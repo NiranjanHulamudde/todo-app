@@ -7,8 +7,8 @@ def get_db():
     conn = psycopg2.connect(
         host='localhost',
         database='todos',
-        user='ninja',
-        password='password'
+        user='postgres',
+        password=''
     )
     return conn
 
